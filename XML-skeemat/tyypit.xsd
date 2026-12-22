@@ -1353,6 +1353,7 @@
                 1 = kokoomateos
                 2 = konferenssialusta
 				3 = verkkoalusta
+				4 = vuosikirja
 		    </xs:documentation>
 		</xs:annotation>
 		<xs:restriction base="xs:string">
@@ -1362,6 +1363,7 @@
 			<xs:enumeration value="1"/>
 			<xs:enumeration value="2"/>
 			<xs:enumeration value="3"/>
+			<xs:enumeration value="4"/>
 		</xs:restriction>
 	</xs:simpleType>	
 	
