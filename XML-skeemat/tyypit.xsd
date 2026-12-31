@@ -1181,6 +1181,7 @@
 			<xs:enumeration value="146"/>   <!-- taiteellinen johtaja -->
 			<xs:enumeration value="147"/>   <!-- graafinen suunnittelija -->	
 			<xs:enumeration value="148"/>   <!-- animaattori -->
+			<xs:enumeration value="149"/>   <!-- säestäjä -->
 		</xs:restriction>
 	</xs:simpleType>
 
